@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "client/dist",
+  "rewrites": [
+    { "source": "/api/:path(.*)", "destination": "/api/taskflow?__taskflow_path=:path" },
+    { "source": "/:page(dashboard|tasks|completed|settings|login|register)", "destination": "/index.html" }
+  ]
+}
